@@ -1,0 +1,30 @@
+{
+  "name": "interlink-ads",
+  "version": "0.1.0",
+  "description": "Interlink Ads — a tasteful, privacy-safe sponsored status line for Claude Code in the terminal.",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "bin": {
+    "interlink-ads": "bin/interlink-ads.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "server",
+    "README.md"
+  ],
+  "scripts": {
+    "serve": "node server/mock-server.js",
+    "render": "node bin/interlink-ads.js render",
+    "status": "node bin/interlink-ads.js status",
+    "install:claude": "node bin/interlink-ads.js install",
+    "uninstall:claude": "node bin/interlink-ads.js uninstall"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0"
+  }
+}
